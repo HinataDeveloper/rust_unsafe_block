@@ -29,21 +29,5 @@
 fn main() {
     println!("\n");
 
-    let number = 100;
-
-    // create raw pointer
-    let raw_number_pointer = &number as *const i32;
-    let raw_number_pointer_two = &raw const number;
-
-    unsafe {
-        println!("value of raw_number_pointer is: {}", *raw_number_pointer);
-    }
-
-    unsafe {
-        println!(
-            "value of raw_number_pointer_two is: {}",
-            *raw_number_pointer_two
-        );
-    }
     println!("\nThe End ...\n");
 }
