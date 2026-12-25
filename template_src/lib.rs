@@ -6,10 +6,10 @@
 
 // Kernel Version: 7.3.10-300.fc45.x86_64
 
-// rustc 1.103.0-nightly (9431e4e32 2026-12-23)
+// rustc 1.103.0-nightly (33686a574 2026-12-24)
 // binary: rustc
-// commit-hash: 9431e4e320dee2ca9b1ddc393113a8d41d673ad5
-// commit-date: 2026-12-23
+// commit-hash: 33686a574337fa6c456e59b2b2acad2fc35d68c5
+// commit-date: 2026-12-24
 // host: x86_64-unknown-linux-gnu
 // release: 1.103.0-nightly
 // LLVM version: 23.1.8
